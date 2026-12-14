@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>그림 주소와 HTML 파일의 경계</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f5f5f5 }
+    main { max-width: 720px; overflow-x: auto; margin: 0 }
+    svg { display: block; min-width: 720px; font-family: Geist, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif }
+  </style>
+</head>
+<body>
+  <main>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 472" width="720" height="472" role="img" aria-labelledby="image-address-title image-address-desc">
+      <title id="image-address-title">그림 주소와 HTML 파일의 경계</title>
+      <desc id="image-address-desc">상대 경로는 옆의 hall.png를 찾고, 데이터 URL은 HTML 안의 문자열에서 PNG를 복원한다.</desc>
+      <rect x="0" y="0" width="720" height="472" rx="0" fill="#f5f5f5" stroke="none" stroke-width="1"/>
+      <text x="32" y="53" text-anchor="start" font-size="34" font-weight="750" fill="#2d3142">그림은 어느 파일에 있을까?</text>
+      <text x="32" y="88" text-anchor="start" font-size="21" font-weight="500" fill="#4f5d75">HTML만 빈 폴더로 복사했을 때 두 주소가 가리키는 곳</text>
+      <text x="32" y="149" text-anchor="start" font-size="25" font-weight="700" fill="#2d3142">상대 경로</text>
+      <text x="374" y="149" text-anchor="start" font-size="25" font-weight="700" fill="#2d3142">데이터 URL</text>
+      <rect x="32" y="172" width="300" height="116" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="2"/>
+      <rect x="374" y="172" width="314" height="204" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="2"/>
+      <text x="52" y="206" text-anchor="start" font-size="22" font-weight="650" fill="#2d3142" font-family="Geist Mono, Menlo, monospace">report.html</text>
+      <text x="394" y="206" text-anchor="start" font-size="22" font-weight="650" fill="#2d3142" font-family="Geist Mono, Menlo, monospace">report.html</text>
+      <text x="52" y="258" text-anchor="start" font-size="21" font-weight="500" fill="#2d3142" font-family="Geist Mono, Menlo, monospace">src=&quot;hall.png&quot;</text>
+      <text x="394" y="250" text-anchor="start" font-size="17" font-weight="500" fill="#4f5d75" font-family="Geist Mono, Menlo, monospace">data:image/png;base64,</text>
+      <path d="M 180 288 V 314 M 173 306 L 180 314 L 187 306" fill="none" stroke="#4f5d75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="60" y="324" width="240" height="52" rx="8" fill="#f5f5f5" stroke="#4f5d75" stroke-width="2" stroke-dasharray="6 5"/>
+      <text x="180" y="357" text-anchor="middle" font-size="21" font-weight="600" fill="#2d3142">바깥 파일  hall.png</text>
+      <rect x="394" y="280" width="274" height="76" rx="8" fill="#f5e7e2" stroke="#bf4520" stroke-width="2"/>
+      <text x="531" y="326" text-anchor="middle" font-size="20" font-weight="650" fill="#2d3142">PNG를 인코딩한 문자열</text>
+      <path d="M 32 404 H 688" fill="none" stroke="#bfc0c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="32" y="442" text-anchor="start" font-size="21" font-weight="650" fill="#2d3142">옆에 PNG가 있어야 표시</text>
+      <text x="374" y="442" text-anchor="start" font-size="21" font-weight="650" fill="#2d3142">HTML 하나로 표시</text>
+    </svg>
+  </main>
+</body>
+</html>
